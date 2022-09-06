@@ -13,6 +13,7 @@ Feature/#[이슈번호] [PR 제목]
 ``
 ex) [#2] feat: 로그인 기능 
 ``
+
 <br/>
 
 ## type
